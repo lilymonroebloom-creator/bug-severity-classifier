@@ -13,3 +13,4 @@ data/bugs_eclipse.csv
 .DS_Store
 .env
 data/resultats_*.csv
+data/*.pdf
